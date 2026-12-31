@@ -4,6 +4,8 @@ I wanted a straight answer on Maven Roasters for the first half of 2023. When di
 
 The file is Maven Analytics' Coffee Shop Sales dataset. Maven describes Maven Roasters as a fictitious coffee shop with three New York locations: Astoria, Hell's Kitchen, and Lower Manhattan. It runs from 1 January to 30 June 2023. There are 149,116 transaction rows and the original 11 columns: transaction id, date, time, quantity, store id, store location, product id, unit price, category, type, and detail. Source: [Maven Analytics Data Playground](https://mavenanalytics.io/data-playground/coffee-shop-sales). License: Public Domain.
 
+![Dashboard with Lower Manhattan selected](Maven%20Coffee%20Sales%20Dasboard.png)
+
 ## What I did
 
 The transactions were already usable. I didn't find missing values in the columns I needed. I added a Revenue column (quantity times unit price) and pulled month, weekday, and hour out of the timestamps so the PivotTables had something to group on.
@@ -14,7 +16,7 @@ Across all three stores, revenue for the six months is $698,812. Hell's Kitchen 
 
 ## Lower Manhattan, since that's the screenshot
 
-The PNG in this repo is the dashboard with Lower Manhattan selected. January revenue there was $26,543. February dipped to $25,320, then it climbed: $32,889 in March, $39,159 in April, $51,700 in May, and $54,446 in June.
+The screenshot above has Lower Manhattan selected. January revenue there was $26,543. February dipped to $25,320, then it climbed: $32,889 in March, $39,159 in April, $51,700 in May, and $54,446 in June.
 
 Monday is the busy day at that store, with 7,136 transactions. Sunday is the quietest, at 6,679. The weekday chart starts at 6,400, so the Monday bar looks louder than the gap really is.
 
